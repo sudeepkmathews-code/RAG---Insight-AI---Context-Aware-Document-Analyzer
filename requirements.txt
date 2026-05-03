@@ -1,0 +1,6 @@
+streamlit
+pdfplumber
+python-dotenv
+requests
+numpy
+scikit-learn
